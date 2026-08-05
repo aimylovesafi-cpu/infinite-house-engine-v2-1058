@@ -1,0 +1,16 @@
+{
+  "name": "infinite-house-engine-v2-1058",
+  "short_name": "infinite-hou",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#FF1493",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
